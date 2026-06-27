@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #1f4037, #99f2c8);
+  color: #fff;
+}
+
+header {
+  background: rgba(0,0,0,0.6);
+  text-align: center;
+  padding: 20px;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: calc(100vh - 140px);
+}
+
+.search-section {
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.search-section label, .search-section input, .search-section button {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.search-section input {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+}
+
+.search-section button {
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: #004aad;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.search-section button:hover {
+  background-color: #007bff;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.5);
+  font-size: 0.9em;
+}

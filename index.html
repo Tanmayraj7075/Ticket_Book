@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flight Booking Portal</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <h1>✈️ Welcome to Tanmay Uran</h1>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <h2>Search Flights</h2>
+
+      <label for="fromCity">From:</label>
+      <input list="cityList" id="fromCity" placeholder="Select departure city">
+
+      <label for="toCity">To:</label>
+      <input list="cityList" id="toCity" placeholder="Select destination city">
+
+      <label for="date">Date of Travel:</label>
+      <input type="date" id="date">
+
+      <datalist id="cityList">
+        <option value="Patna">
+        <option value="Delhi">
+        <option value="Mumbai">
+        <option value="Bangalore">
+        <option value="Chennai">
+        <option value="Kolkata">
+        <option value="Hyderabad">
+        <option value="Goa">
+        <option value="Jaipur">
+      </datalist>
+
+      <button id="searchFlights">Search Flights</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Flight Booking Portal | Tanmay Raj</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
